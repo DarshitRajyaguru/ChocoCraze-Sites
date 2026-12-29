@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The ChocoCraze – Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/style.css" />
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="./assets/app.js"></script>
+</head>
+<body id="top">
+  <div class="cc-cursor" id="ccCursor"></div>
+  <div class="cc-cursor-dot" id="ccCursorDot"></div>
+
+  <header class="cc-header">
+    <a href="index.html" class="cc-brand"><img src="assets/chococraze-logo.png" alt="The ChocoCraze Logo" />THE CHOCOCRAZE</a>
+    <ul class="cc-nav">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="story.html">Our Story</a></li>
+      <li><a href="#reserveSection">Reserve</a></li>
+    </ul>
+    <div class="cc-header-actions">
+      <a class="cc-zomato-pill" href="https://www.zomato.com/" target="_blank" rel="noopener">Zomato</a>
+      <button class="cc-cart-btn" id="openCartBtn">Order now <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <section class="cc-hero" id="ccHero">
+    <div class="cc-hero-watermark" id="heroWatermark">MOUSSE</div>
+    <div class="cc-hero-grid">
+      <div>
+        <div class="cc-kicker" id="heroKicker">01 — MOUSSES</div>
+        <h1 id="heroTitle">Belgian Choco Mousse</h1>
+        <div class="cc-tagline" id="heroTagline">SILKY. NATURAL SUGAR. IRRESISTIBLE.</div>
+        <p class="cc-hero-desc" id="heroDesc">Whipped dark chocolate mousse layered with natural sweetener and cocoa nibs.</p>
+        <div class="cc-chips" id="heroChips"></div>
+        <div class="cc-price-row"><span class="from">FROM</span><strong id="heroPrice">₹180</strong></div>
+      </div>
+      <div class="cc-hero-visual">
+        <img id="heroImg" src="assets/chocolate-mousse.png" alt="Belgian Choco Mousse" />
+        <div class="cc-carousel-bar">
+          <button class="cc-arrow" id="prevSlide">‹</button>
+          <div id="heroThumbs" style="display:flex;gap:8px;"></div>
+          <button class="cc-arrow" id="nextSlide">›</button>
+        </div>
+      </div>
+      <aside class="cc-customizer">
+        <h2>MAKE IT YOURS</h2>
+        <div class="cc-opt-label">PORTION SIZE</div>
+        <div class="cc-seg" id="sizeSeg">
+          <button data-delta="0" class="active">Cup</button>
+          <button data-delta="60">Jar +₹60</button>
+          <button data-delta="160">Tin +₹160</button>
+        </div>
+        <div class="cc-opt-label">SWEETNESS</div>
+        <div class="cc-seg cc-seg-4" id="sweetSeg">
+          <button>Light</button><button class="active">Balanced</button><button>Rich</button><button>Extra</button>
+        </div>
+        <div class="cc-opt-label">ADD-ONS</div>
+        <label class="cc-addon"><span><input type="checkbox" data-price="30" /> Extra choco chips</span><strong>+₹30</strong></label>
+        <label class="cc-addon"><span><input type="checkbox" data-price="40" /> Roasted hazelnuts</span><strong>+₹40</strong></label>
+        <label class="cc-addon"><span><input type="checkbox" data-price="35" /> Warm ganache drizzle</span><strong>+₹35</strong></label>
+        <div class="cc-customizer-foot">
+          <div class="cc-qty"><button id="qtyMinus">−</button><span id="qtyVal">1</span><button id="qtyPlus">+</button></div>
+          <button class="cc-add-btn" id="addCustomBtn">ADD ₹180</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="cc-marquee">
+    <div class="cc-marquee-track">
+      <span>FRESH DAILY ✺ NATURAL SUGAR ✺ @CHOCO_CRAZE_2025 ✺ ZOMATO READY ✺ MOUSSE · CHEESECAKE · DREAM TINS ✺</span>
+      <span>FRESH DAILY ✺ NATURAL SUGAR ✺ @CHOCO_CRAZE_2025 ✺ ZOMATO READY ✺ MOUSSE · CHEESECAKE · DREAM TINS ✺</span>
+    </div>
+  </div>
+
+  <section class="cc-section">
+    <div class="cc-sec-kicker">THE MENU</div>
+    <h2 class="cc-sec-title">Signature Cravings. Zero regrets.</h2>
+    <div class="cc-grid" id="homeMenuGrid"></div>
+    <div style="margin-top:28px;"><a class="cc-pill active" style="text-decoration:none;" href="menu.html">See the full menu →</a></div>
+  </section>
+
+  <section class="cc-section" style="padding-top:0;">
+    <div class="cc-sec-kicker">FROM OUR COUNTER</div>
+    <h2 class="cc-sec-title">Fresh off the counter.</h2>
+    <div class="cc-gallery" id="counterGallery"></div>
+  </section>
+
+  <section class="cc-section" id="reserveSection" style="padding-top:0;">
+    <div class="cc-reserve-box">
+      <div>
+        <div class="cc-sec-kicker">CUSTOM ORDERS</div>
+        <h2 class="cc-sec-title" style="font-size:2.2rem;">Book your hamper.</h2>
+        <p style="color:var(--muted);">H 703, Aakash Residency, Club 07 Road · @choco_craze_2025</p>
+      </div>
+      <form class="cc-form-grid" id="reserveForm">
+        <input type="text" placeholder="Your Name" required />
+        <input type="tel" placeholder="Phone (+91)" required />
+        <input type="date" required />
+        <select><option>Gift Hamper</option><option>Dream Tin Box</option><option>Brownie Assortment</option></select>
+        <textarea class="full" rows="3" placeholder="Flavours, natural-sugar notes, gift card..."></textarea>
+        <button type="submit" class="cc-add-btn full" style="grid-column:1/-1;">Request Custom Order</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="cc-footer">
+    <div class="cc-footer-grid">
+      <div><h4>EXPLORE</h4><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="story.html">Our Story</a></li></ul></div>
+      <div><h4>ORDER &amp; SOCIAL</h4><ul><li><a href="https://www.zomato.com/" target="_blank" rel="noopener">Zomato</a></li><li><a href="https://www.instagram.com/choco_craze_2025/" target="_blank" rel="noopener">@choco_craze_2025</a></li></ul></div>
+      <div><h4>VISIT</h4><ul><li>H 703, Aakash Residency, Club 07 Road</li><li>Pickup &amp; Zomato Delivery</li></ul></div>
+    </div>
+    <div class="cc-wordmark">THE CHOCOCRAZE</div>
+  </footer>
+
+  <aside class="cc-drawer" id="cartDrawer">
+    <div>
+      <div style="display:flex;justify-content:space-between;align-items:center;"><h3>Your Order</h3><button id="closeCartBtn" style="background:none;border:none;color:#fff;font-size:1.4rem;cursor:pointer;">✕</button></div>
+      <div class="cc-cart-items" id="cartItems"></div>
+    </div>
+    <div>
+      <div style="display:flex;justify-content:space-between;margin-bottom:14px;font-weight:700;"><span>Total</span><span id="cartTotal">₹0</span></div>
+      <a class="cc-btn-zomato" style="display:block;text-align:center;" href="https://www.zomato.com/" target="_blank" rel="noopener">Checkout via Zomato</a>
+    </div>
+  </aside>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      let idx = 0, sizeDelta = 0, qty = 1;
+      const thumbs = document.getElementById('heroThumbs');
+      const render = i => {
+        idx = (i + CC_ITEMS.length) % CC_ITEMS.length;
+        const item = CC_ITEMS[idx];
+        document.getElementById('ccHero').style.setProperty('--hero-bg', item.bg);
+        document.getElementById('heroWatermark').textContent = item.word;
+        document.getElementById('heroKicker').textContent = `0${idx + 1} — ${item.cat.toUpperCase()}`;
+        document.getElementById('heroTitle').textContent = item.name;
+        document.getElementById('heroTagline').textContent = item.tagline;
+        document.getElementById('heroDesc').textContent = item.desc;
+        document.getElementById('heroPrice').textContent = `₹${item.price}`;
+        document.getElementById('heroImg').src = item.img;
+        document.getElementById('heroChips').innerHTML = item.chips.map(c => `<span class="cc-chip">${c}</span>`).join('');
+        [...thumbs.children].forEach((t, n) => t.classList.toggle('active', n === idx));
+        updateTotal();
+      };
+      window.ccSelectHero = i => { render(i); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+      CC_ITEMS.forEach((it, n) => {
+        const b = document.createElement('button');
+        b.className = 'cc-thumb' + (n === 0 ? ' active' : '');
+        b.innerHTML = `<img src="${it.img}" alt="${it.name}" />`;
+        b.onclick = () => render(n);
+        thumbs.appendChild(b);
+      });
+      const addons = () => [...document.querySelectorAll('.cc-addon input:checked')].reduce((s, c) => s + Number(c.dataset.price), 0);
+      const updateTotal = () => { document.getElementById('addCustomBtn').textContent = `ADD ₹${(CC_ITEMS[idx].price + sizeDelta + addons()) * qty}`; };
+      document.getElementById('prevSlide').onclick = () => render(idx - 1);
+      document.getElementById('nextSlide').onclick = () => render(idx + 1);
+      document.querySelectorAll('#sizeSeg button').forEach(b => b.onclick = () => { document.querySelectorAll('#sizeSeg button').forEach(x => x.classList.remove('active')); b.classList.add('active'); sizeDelta = Number(b.dataset.delta); updateTotal(); });
+      document.querySelectorAll('#sweetSeg button').forEach(b => b.onclick = () => { document.querySelectorAll('#sweetSeg button').forEach(x => x.classList.remove('active')); b.classList.add('active'); });
+      document.querySelectorAll('.cc-addon input').forEach(c => c.onchange = updateTotal);
+      document.getElementById('qtyMinus').onclick = () => { qty = Math.max(1, qty - 1); document.getElementById('qtyVal').textContent = qty; updateTotal(); };
+      document.getElementById('qtyPlus').onclick = () => { qty++; document.getElementById('qtyVal').textContent = qty; updateTotal(); };
+      document.getElementById('addCustomBtn').onclick = () => {
+        const sizeLabel = document.querySelector('#sizeSeg button.active').textContent;
+        ccAddToCart(`${CC_ITEMS[idx].name} (${sizeLabel})`, CC_ITEMS[idx].price + sizeDelta + addons(), qty);
+      };
+      document.getElementById('homeMenuGrid').innerHTML = CC_ITEMS.slice(0, 6).map(ccCardHTML).join('');
+      const gal = CC_ITEMS.concat(CC_ITEMS.slice(0, 5));
+      document.getElementById('counterGallery').innerHTML = gal.map((it, n) => `<img src="${it.img}" alt="${it.name}" onclick="ccSelectHero(${n % CC_ITEMS.length})" />`).join('');
+      document.getElementById('reserveForm').onsubmit = e => { e.preventDefault(); alert('Request noted! Confirm via @choco_craze_2025 or Zomato.'); e.target.reset(); };
+      render(0);
+    });
+  </script>
+</body>
+</html>

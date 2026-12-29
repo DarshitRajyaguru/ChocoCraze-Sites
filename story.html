@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Story – The ChocoCraze</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <div class="cc-cursor" id="ccCursor"></div>
+  <div class="cc-cursor-dot" id="ccCursorDot"></div>
+
+  <header class="cc-header">
+    <a href="index.html" class="cc-brand"><img src="assets/chococraze-logo.png" alt="The ChocoCraze Logo" />THE CHOCOCRAZE</a>
+    <ul class="cc-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="story.html" class="active">Our Story</a></li>
+      <li><a href="index.html#reserveSection">Reserve</a></li>
+    </ul>
+    <div class="cc-header-actions">
+      <a class="cc-zomato-pill" href="https://www.zomato.com/" target="_blank" rel="noopener">Zomato</a>
+      <button class="cc-cart-btn" id="openCartBtn">Order now <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <section class="cc-section">
+    <div class="cc-sec-kicker">OUR STORY</div>
+    <h1 class="cc-sec-title">Born at home. Crafted for cravings.</h1>
+    <p class="cc-sec-sub">From H 703, Aakash Residency, Club 07 Road, The ChocoCraze crafts homemade natural-sugar mousses, cheesecakes, jars, brownies, dream tins, cold coco, and gift hampers for <strong>@choco_craze_2025</strong> and Zomato.</p>
+    <div class="cc-stats">
+      <div class="cc-stat"><strong>100%</strong><span>Natural-sugar focus</span></div>
+      <div class="cc-stat"><strong>7+</strong><span>Signature dessert lines</span></div>
+      <div class="cc-stat"><strong>4.9★</strong><span>Fan-loved batches</span></div>
+      <div class="cc-stat"><strong>Daily</strong><span>Fresh Zomato &amp; pickup</span></div>
+    </div>
+    <div class="cc-gallery" id="storyGallery" style="margin-top:34px;"></div>
+  </section>
+
+  <section class="cc-cta">
+    <div class="cc-kicker" style="color:var(--accent-lime);">CRAVING SOMETHING SWEET?</div>
+    <h2>Your next favourite bite is one tap away.</h2>
+    <div class="cc-btn-row">
+      <a class="cc-btn-zomato" href="https://www.zomato.com/" target="_blank" rel="noopener">Order on Zomato</a>
+      <a class="cc-btn-ghost" href="https://www.instagram.com/choco_craze_2025/" target="_blank" rel="noopener">Follow @choco_craze_2025</a>
+    </div>
+  </section>
+
+  <footer class="cc-footer">
+    <div class="cc-footer-grid">
+      <div><h4>EXPLORE</h4><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="story.html">Our Story</a></li></ul></div>
+      <div><h4>ORDER &amp; SOCIAL</h4><ul><li><a href="https://www.zomato.com/" target="_blank" rel="noopener">Zomato</a></li><li><a href="https://www.instagram.com/choco_craze_2025/" target="_blank" rel="noopener">@choco_craze_2025</a></li></ul></div>
+      <div><h4>VISIT</h4><ul><li>H 703, Aakash Residency, Club 07 Road</li><li>Pickup &amp; Zomato Delivery</li></ul></div>
+    </div>
+    <div class="cc-wordmark">THE CHOCOCRAZE</div>
+  </footer>
+
+  <aside class="cc-drawer" id="cartDrawer">
+    <div>
+      <div style="display:flex;justify-content:space-between;align-items:center;"><h3>Your Order</h3><button id="closeCartBtn" style="background:none;border:none;color:#fff;font-size:1.4rem;cursor:pointer;">✕</button></div>
+      <div class="cc-cart-items" id="cartItems"></div>
+    </div>
+    <div>
+      <div style="display:flex;justify-content:space-between;margin-bottom:14px;font-weight:700;"><span>Total</span><span id="cartTotal">₹0</span></div>
+      <a class="cc-btn-zomato" style="display:block;text-align:center;" href="https://www.zomato.com/" target="_blank" rel="noopener">Checkout via Zomato</a>
+    </div>
+  </aside>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      const gal = CC_ITEMS.concat(CC_ITEMS.slice(0, 5));
+      document.getElementById('storyGallery').innerHTML = gal.map(it => `<img src="${it.img}" alt="${it.name}" />`).join('');
+    });
+  </script>
+</body>
+</html>
