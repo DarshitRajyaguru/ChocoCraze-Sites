@@ -1,14 +1,21 @@
-# The ChocoCraze Website (Multi-Page Build)
+# The ChocoCraze Website
 
-Based on the layout, customized for **The ChocoCraze** (`@choco_craze_2025`, H 703, Aakash Residency, Club 07 Road, Gandhinagar/Gujarat, India) with Zomato ordering links, INR (`₹`) pricing, GSAP scroll/entrance animations, and a custom cursor.
+A showcase site for **The ChocoCraze** (`@choco_craze_2025`), a small-batch dessert kitchen. The site shows products only: no prices and no online ordering.
 
-## Pages Included
-- `index.html` — Home spotlight carousel, **Make It Yours** customizer, marquee, signature menu preview, counter gallery, 3-step ordering strip, custom order / reservation form, and cart drawer.
-- `menu.html` — Full filterable dessert catalogue (`All`, `Mousses`, `Cheesecakes`, `Dessert Jars`, `Brownies`, `Dream Tin Cakes`, `Cold Coco`, `Gift Hampers`).
-- `story.html` — Brand story, stats strip, counter gallery, CTA banner, and cart drawer.
-- `assets/styles.css` — Shared design tokens, custom cursor, hero/card/drawer styles, and responsive rules.
-- `assets/app.js` — Shared item catalog, `localStorage` cart state, custom cursor, GSAP animations, and filters.
+## Pages
+- `index.html`: product slider with spinning badge and thumbnail rail, draggable menu track, photo gallery, story block, Find Us, and call-to-action.
+- `menu.html`: full catalogue with category filters and a photo lightbox.
+- `story.html`: brand story, stats, and follow / Zomato call-to-action.
 
-## Replace Before Publishing
-1. Add your product photos and logo under `assets/` (`chococraze-logo.png`, `chocolate-mousse.png`, `blueberry-cheesecake.png`, `dessert-jar.png`, `brownie.png`, `dream-tin-cake.png`, `cold-coco.png`, `gift-hamper.png`).
-2. Update `ZOMATO_URL` and the phone number (`+91 XXXXX XXXXX`) in `assets/app.js` and the HTML files.
+## Files
+- `assets/style.css`: colours, header, slider, cards, animations, responsive rules.
+- `assets/app.js`: product catalogue (`CC_ITEMS`), slider, drag track, filters, lightbox, cursor, and scroll animations.
+- `assets/cutouts/`: product photos with the background removed (WebP, transparent). Used in the slider, cards, and story page.
+- `assets/images/`: original product photos. Used in the gallery and lightbox.
+
+## Before you publish, replace these placeholders
+1. Phone number: `+91 00000 00000` and `tel:+910000000000`, in every page (footer, and the Call card on the home page).
+2. Zomato link: `https://www.zomato.com/`, in every page. Replace it with the exact restaurant page URL.
+
+## Adding or changing products
+Add a cutout (transparent PNG or WebP) to `assets/cutouts/` and the original photo to `assets/images/`, both named after the product id. Then add an entry to `CC_ITEMS` in `assets/app.js`. The slider, menu, gallery, and filters update automatically.

@@ -4,177 +4,144 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The ChocoCraze – Home</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./assets/style.css" />
+  <meta name="description" content="Small-batch mousses, cheesecakes, brownies, dessert jars, dream tins and cold coco. Find us on Zomato and Instagram." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script defer src="./assets/app.js"></script>
+  <script defer src="assets/app.js"></script>
 </head>
 <body id="top">
   <div class="cc-cursor" id="ccCursor"></div>
-  <div class="cc-cursor-dot" id="ccCursorDot"></div>
+  <div class="cc-dot" id="ccDot"></div>
 
-  <header class="cc-header">
-    <a href="index.html" class="cc-brand"><img src="assets/chococraze-logo.png" alt="The ChocoCraze Logo" />THE CHOCOCRAZE</a>
-    <ul class="cc-nav">
+  <header class="cc-header" id="ccHeader">
+    <a href="index.html" class="cc-brand" aria-label="The ChocoCraze home"><span class="cc-brand-mark">CC</span><span>THE CHOCOCRAZE</span></a>
+    <button class="cc-menu-toggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open navigation"><span></span><span></span><span></span></button>
+    <ul class="cc-nav" id="siteNav">
       <li><a href="index.html" class="active">Home</a></li>
       <li><a href="menu.html">Menu</a></li>
       <li><a href="story.html">Our Story</a></li>
-      <li><a href="#reserveSection">Reserve</a></li>
+      <li><a href="#visit" class="cc-pill-link">Find Us</a></li>
+      <li class="cc-nav-foot"><a href="https://www.zomato.com/" target="_blank" rel="noopener">Zomato</a><a href="https://www.instagram.com/choco_craze_2025/" target="_blank" rel="noopener">Instagram</a><a href="tel:+910000000000">Call us</a></li>
     </ul>
-    <div class="cc-header-actions">
-      <a class="cc-zomato-pill" href="https://www.zomato.com/" target="_blank" rel="noopener">Zomato</a>
-      <button class="cc-cart-btn" id="openCartBtn">Order now <span id="cartCount">0</span></button>
-    </div>
   </header>
 
   <section class="cc-hero" id="ccHero">
-    <div class="cc-hero-watermark" id="heroWatermark">MOUSSE</div>
+    <div class="cc-hero-watermark" id="heroWatermark" aria-hidden="true">MOUSSE</div>
     <div class="cc-hero-grid">
-      <div>
-        <div class="cc-kicker" id="heroKicker">01 — MOUSSES</div>
-        <h1 id="heroTitle">Belgian Choco Mousse</h1>
-        <div class="cc-tagline" id="heroTagline">SILKY. NATURAL SUGAR. IRRESISTIBLE.</div>
-        <p class="cc-hero-desc" id="heroDesc">Whipped dark chocolate mousse layered with natural sweetener and cocoa nibs.</p>
+      <div class="cc-hero-copy">
+        <p class="cc-kicker" id="heroKicker">01 — Dream Tins</p>
+        <h1 id="heroTitle">Dream Tin Cakes</h1>
+        <p class="cc-tagline" id="heroTagline"></p>
+        <p class="cc-hero-desc" id="heroDesc"></p>
         <div class="cc-chips" id="heroChips"></div>
-        <div class="cc-price-row"><span class="from">FROM</span><strong id="heroPrice">₹180</strong></div>
-      </div>
-      <div class="cc-hero-visual">
-        <img id="heroImg" src="assets/chocolate-mousse.png" alt="Belgian Choco Mousse" />
-        <div class="cc-carousel-bar">
-          <button class="cc-arrow" id="prevSlide">‹</button>
-          <div id="heroThumbs" style="display:flex;gap:8px;"></div>
-          <button class="cc-arrow" id="nextSlide">›</button>
+        <div class="cc-hero-actions">
+          <a class="cc-btn cc-btn-primary" href="menu.html">Explore the menu</a>
+          <a class="cc-btn cc-btn-light" href="https://www.zomato.com/" target="_blank" rel="noopener">Find us on Zomato</a>
         </div>
       </div>
-      <aside class="cc-customizer">
-        <h2>MAKE IT YOURS</h2>
-        <div class="cc-opt-label">PORTION SIZE</div>
-        <div class="cc-seg" id="sizeSeg">
-          <button data-delta="0" class="active">Cup</button>
-          <button data-delta="60">Jar +₹60</button>
-          <button data-delta="160">Tin +₹160</button>
+      <div class="cc-stage">
+        <svg class="cc-orbit" viewBox="0 0 120 120" aria-hidden="true">
+          <defs><path id="orbitPath" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0" /></defs>
+          <circle cx="60" cy="60" r="58" fill="#F0B5A5" />
+          <text font-size="9.2" font-weight="800" letter-spacing="2.2" fill="#2E1B15"><textPath href="#orbitPath">BAKED FRESH · SHARED WITH LOVE · </textPath></text>
+        </svg>
+        <div class="cc-float"><img id="heroImg" src="assets/cutouts/dream-tin-cakes.webp" alt="Dream Tin Cakes" /></div>
+        <div class="cc-controls">
+          <button class="cc-arrow" id="prevSlide" type="button" aria-label="Previous product">‹</button>
+          <div class="cc-thumbs" id="heroThumbs"></div>
+          <button class="cc-arrow" id="nextSlide" type="button" aria-label="Next product">›</button>
         </div>
-        <div class="cc-opt-label">SWEETNESS</div>
-        <div class="cc-seg cc-seg-4" id="sweetSeg">
-          <button>Light</button><button class="active">Balanced</button><button>Rich</button><button>Extra</button>
-        </div>
-        <div class="cc-opt-label">ADD-ONS</div>
-        <label class="cc-addon"><span><input type="checkbox" data-price="30" /> Extra choco chips</span><strong>+₹30</strong></label>
-        <label class="cc-addon"><span><input type="checkbox" data-price="40" /> Roasted hazelnuts</span><strong>+₹40</strong></label>
-        <label class="cc-addon"><span><input type="checkbox" data-price="35" /> Warm ganache drizzle</span><strong>+₹35</strong></label>
-        <div class="cc-customizer-foot">
-          <div class="cc-qty"><button id="qtyMinus">−</button><span id="qtyVal">1</span><button id="qtyPlus">+</button></div>
-          <button class="cc-add-btn" id="addCustomBtn">ADD ₹180</button>
-        </div>
-      </aside>
+        <p class="cc-count" id="heroCount">01 / 09</p>
+      </div>
     </div>
   </section>
 
-  <div class="cc-marquee">
+  <div class="cc-marquee" aria-hidden="true">
     <div class="cc-marquee-track">
-      <span>FRESH DAILY ✺ NATURAL SUGAR ✺ @CHOCO_CRAZE_2025 ✺ ZOMATO READY ✺ MOUSSE · CHEESECAKE · DREAM TINS ✺</span>
-      <span>FRESH DAILY ✺ NATURAL SUGAR ✺ @CHOCO_CRAZE_2025 ✺ ZOMATO READY ✺ MOUSSE · CHEESECAKE · DREAM TINS ✺</span>
+      <span>FRESH DAILY ✺ SMALL BATCHES ✺ @CHOCO_CRAZE_2025 ✺ MOUSSE · CHEESECAKE · DREAM TINS ✺</span>
+      <span>FRESH DAILY ✺ SMALL BATCHES ✺ @CHOCO_CRAZE_2025 ✺ MOUSSE · CHEESECAKE · DREAM TINS ✺</span>
     </div>
   </div>
 
-  <section class="cc-section">
-    <div class="cc-sec-kicker">THE MENU</div>
-    <h2 class="cc-sec-title">Signature Cravings. Zero regrets.</h2>
-    <div class="cc-grid" id="homeMenuGrid"></div>
-    <div style="margin-top:28px;"><a class="cc-pill active" style="text-decoration:none;" href="menu.html">See the full menu →</a></div>
-  </section>
-
-  <section class="cc-section" style="padding-top:0;">
-    <div class="cc-sec-kicker">FROM OUR COUNTER</div>
-    <h2 class="cc-sec-title">Fresh off the counter.</h2>
-    <div class="cc-gallery" id="counterGallery"></div>
-  </section>
-
-  <section class="cc-section" id="reserveSection" style="padding-top:0;">
-    <div class="cc-reserve-box">
+  <section class="cc-section" id="menu">
+    <div class="cc-head" data-reveal>
       <div>
-        <div class="cc-sec-kicker">CUSTOM ORDERS</div>
-        <h2 class="cc-sec-title" style="font-size:2.2rem;">Book your hamper.</h2>
-        <p style="color:var(--muted);">H 703, Aakash Residency, Club 07 Road · @choco_craze_2025</p>
+        <p class="cc-sec-kicker">The menu · made in small batches</p>
+        <h2 class="cc-sec-title">Small batches, <em>big cravings.</em></h2>
       </div>
-      <form class="cc-form-grid" id="reserveForm">
-        <input type="text" placeholder="Your Name" required />
-        <input type="tel" placeholder="Phone (+91)" required />
-        <input type="date" required />
-        <select><option>Gift Hamper</option><option>Dream Tin Box</option><option>Brownie Assortment</option></select>
-        <textarea class="full" rows="3" placeholder="Flavours, natural-sugar notes, gift card..."></textarea>
-        <button type="submit" class="cc-add-btn full" style="grid-column:1/-1;">Request Custom Order</button>
-      </form>
+      <div class="cc-track-controls">
+        <span class="cc-hint">Drag to explore</span>
+        <button class="cc-arrow dark" id="trackPrev" type="button" aria-label="Scroll menu left">‹</button>
+        <button class="cc-arrow dark" id="trackNext" type="button" aria-label="Scroll menu right">›</button>
+        <a class="cc-text-link" href="menu.html">View full menu</a>
+      </div>
+    </div>
+    <div class="cc-track" id="menuTrack"></div>
+  </section>
+
+  <section class="cc-section cc-counter" id="counter">
+    <div class="cc-counter-inner">
+      <div data-reveal>
+        <p class="cc-sec-kicker">A peek behind the counter</p>
+        <h2 class="cc-sec-title">Fresh from <em>our kitchen.</em></h2>
+        <p class="cc-lead">Every batch starts with a little care and a lot of chocolate. Tap any photo to see it up close.</p>
+      </div>
+      <div class="cc-gallery" id="gallery" data-reveal></div>
+    </div>
+  </section>
+
+  <section class="cc-section" id="story">
+    <div class="cc-story-grid">
+      <div class="cc-pair" data-reveal aria-hidden="true">
+        <span class="cc-pair-blob"></span>
+        <img class="cc-pair-a" src="assets/cutouts/brownie.webp" alt="" />
+        <img class="cc-pair-b" src="assets/cutouts/dream-tin-cakes.webp" alt="" />
+      </div>
+      <div data-reveal>
+        <p class="cc-sec-kicker">Our story</p>
+        <h2 class="cc-sec-title">Born at home. <em>Crafted for cravings.</em></h2>
+        <p class="cc-lead">From H 703, Aakash Residency, Club 07 Road, The ChocoCraze makes homemade mousses, cheesecakes, brownies, dessert jars, dream tins and cold coco. Follow <strong>@choco_craze_2025</strong> for new creations.</p>
+        <a class="cc-text-link" href="story.html">Read our story</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cc-section" id="visit">
+    <div class="cc-visit-inner">
+      <div class="cc-visit-copy" data-reveal>
+        <p class="cc-sec-kicker">Find us</p>
+        <h2 class="cc-sec-title">Come say <em>hello.</em></h2>
+        <p class="cc-lead">Visit our kitchen, call us, or follow along on Instagram. For gift hampers, corporate and custom orders, reach out and we will get back to you.</p>
+      </div>
+      <div class="cc-visit-grid" data-reveal>
+        <div class="cc-visit-card"><h4>Address</h4><p>H 703, Aakash Residency<br />Club 07 Road, Gandhinagar, Gujarat</p></div>
+        <div class="cc-visit-card"><h4>Call</h4><p><a href="tel:+910000000000">+91 00000 00000</a></p></div>
+        <div class="cc-visit-card"><h4>Zomato</h4><p><a href="https://www.zomato.com/" target="_blank" rel="noopener">The Choco Craze</a></p></div>
+        <div class="cc-visit-card"><h4>Instagram</h4><p><a href="https://www.instagram.com/choco_craze_2025/" target="_blank" rel="noopener">@choco_craze_2025</a></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cc-cta">
+    <p class="cc-kicker">Craving something sweet?</p>
+    <h2>Your next favourite is one bite away.</h2>
+    <div class="cc-btn-row">
+      <a class="cc-btn cc-btn-primary" href="https://www.zomato.com/" target="_blank" rel="noopener">Find us on Zomato</a>
+      <a class="cc-btn cc-btn-light" href="https://www.instagram.com/choco_craze_2025/" target="_blank" rel="noopener">Follow @choco_craze_2025</a>
     </div>
   </section>
 
   <footer class="cc-footer">
     <div class="cc-footer-grid">
-      <div><h4>EXPLORE</h4><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="story.html">Our Story</a></li></ul></div>
-      <div><h4>ORDER &amp; SOCIAL</h4><ul><li><a href="https://www.zomato.com/" target="_blank" rel="noopener">Zomato</a></li><li><a href="https://www.instagram.com/choco_craze_2025/" target="_blank" rel="noopener">@choco_craze_2025</a></li></ul></div>
-      <div><h4>VISIT</h4><ul><li>H 703, Aakash Residency, Club 07 Road</li><li>Pickup &amp; Zomato Delivery</li></ul></div>
+      <div><h4>EXPLORE</h4><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="story.html">Our Story</a></li><li><a href="#visit">Find Us</a></li></ul></div>
+      <div><h4>FOLLOW</h4><ul><li><a href="https://www.instagram.com/choco_craze_2025/" target="_blank" rel="noopener">@choco_craze_2025</a></li><li><a href="https://www.zomato.com/" target="_blank" rel="noopener">Zomato: The Choco Craze</a></li></ul></div>
+      <div><h4>VISIT</h4><ul><li>H 703, Aakash Residency, Club 07 Road, Gandhinagar, Gujarat</li><li><a href="tel:+910000000000">+91 00000 00000</a></li><li>Gift hampers, corporate and custom orders</li></ul></div>
     </div>
-    <div class="cc-wordmark">THE CHOCOCRAZE</div>
+    <div class="cc-wordmark" aria-hidden="true">THE CHOCOCRAZE</div>
+    <div class="cc-legal"><span>© 2026 The ChocoCraze. Small-batch desserts.</span><a href="#top">Back to top ↑</a></div>
   </footer>
-
-  <aside class="cc-drawer" id="cartDrawer">
-    <div>
-      <div style="display:flex;justify-content:space-between;align-items:center;"><h3>Your Order</h3><button id="closeCartBtn" style="background:none;border:none;color:#fff;font-size:1.4rem;cursor:pointer;">✕</button></div>
-      <div class="cc-cart-items" id="cartItems"></div>
-    </div>
-    <div>
-      <div style="display:flex;justify-content:space-between;margin-bottom:14px;font-weight:700;"><span>Total</span><span id="cartTotal">₹0</span></div>
-      <a class="cc-btn-zomato" style="display:block;text-align:center;" href="https://www.zomato.com/" target="_blank" rel="noopener">Checkout via Zomato</a>
-    </div>
-  </aside>
-
-  <script>
-    window.addEventListener('DOMContentLoaded', () => {
-      let idx = 0, sizeDelta = 0, qty = 1;
-      const thumbs = document.getElementById('heroThumbs');
-      const render = i => {
-        idx = (i + CC_ITEMS.length) % CC_ITEMS.length;
-        const item = CC_ITEMS[idx];
-        document.getElementById('ccHero').style.setProperty('--hero-bg', item.bg);
-        document.getElementById('heroWatermark').textContent = item.word;
-        document.getElementById('heroKicker').textContent = `0${idx + 1} — ${item.cat.toUpperCase()}`;
-        document.getElementById('heroTitle').textContent = item.name;
-        document.getElementById('heroTagline').textContent = item.tagline;
-        document.getElementById('heroDesc').textContent = item.desc;
-        document.getElementById('heroPrice').textContent = `₹${item.price}`;
-        document.getElementById('heroImg').src = item.img;
-        document.getElementById('heroChips').innerHTML = item.chips.map(c => `<span class="cc-chip">${c}</span>`).join('');
-        [...thumbs.children].forEach((t, n) => t.classList.toggle('active', n === idx));
-        updateTotal();
-      };
-      window.ccSelectHero = i => { render(i); window.scrollTo({ top: 0, behavior: 'smooth' }); };
-      CC_ITEMS.forEach((it, n) => {
-        const b = document.createElement('button');
-        b.className = 'cc-thumb' + (n === 0 ? ' active' : '');
-        b.innerHTML = `<img src="${it.img}" alt="${it.name}" />`;
-        b.onclick = () => render(n);
-        thumbs.appendChild(b);
-      });
-      const addons = () => [...document.querySelectorAll('.cc-addon input:checked')].reduce((s, c) => s + Number(c.dataset.price), 0);
-      const updateTotal = () => { document.getElementById('addCustomBtn').textContent = `ADD ₹${(CC_ITEMS[idx].price + sizeDelta + addons()) * qty}`; };
-      document.getElementById('prevSlide').onclick = () => render(idx - 1);
-      document.getElementById('nextSlide').onclick = () => render(idx + 1);
-      document.querySelectorAll('#sizeSeg button').forEach(b => b.onclick = () => { document.querySelectorAll('#sizeSeg button').forEach(x => x.classList.remove('active')); b.classList.add('active'); sizeDelta = Number(b.dataset.delta); updateTotal(); });
-      document.querySelectorAll('#sweetSeg button').forEach(b => b.onclick = () => { document.querySelectorAll('#sweetSeg button').forEach(x => x.classList.remove('active')); b.classList.add('active'); });
-      document.querySelectorAll('.cc-addon input').forEach(c => c.onchange = updateTotal);
-      document.getElementById('qtyMinus').onclick = () => { qty = Math.max(1, qty - 1); document.getElementById('qtyVal').textContent = qty; updateTotal(); };
-      document.getElementById('qtyPlus').onclick = () => { qty++; document.getElementById('qtyVal').textContent = qty; updateTotal(); };
-      document.getElementById('addCustomBtn').onclick = () => {
-        const sizeLabel = document.querySelector('#sizeSeg button.active').textContent;
-        ccAddToCart(`${CC_ITEMS[idx].name} (${sizeLabel})`, CC_ITEMS[idx].price + sizeDelta + addons(), qty);
-      };
-      document.getElementById('homeMenuGrid').innerHTML = CC_ITEMS.slice(0, 6).map(ccCardHTML).join('');
-      const gal = CC_ITEMS.concat(CC_ITEMS.slice(0, 5));
-      document.getElementById('counterGallery').innerHTML = gal.map((it, n) => `<img src="${it.img}" alt="${it.name}" onclick="ccSelectHero(${n % CC_ITEMS.length})" />`).join('');
-      document.getElementById('reserveForm').onsubmit = e => { e.preventDefault(); alert('Request noted! Confirm via @choco_craze_2025 or Zomato.'); e.target.reset(); };
-      render(0);
-    });
-  </script>
 </body>
 </html>
