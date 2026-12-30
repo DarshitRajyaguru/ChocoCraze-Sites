@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#170e0b">
+  <meta name="description" content="The ChocoCraze — handcrafted vegetarian desserts, made with couverture chocolate and premium ingredients in Ahmedabad.">
+  <title>The ChocoCraze — A Little More Indulgence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r155/three.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <div class="loader" aria-hidden="true"><div class="loader-mark">CC<span>®</span></div><div class="loader-line"><i></i></div><p>MADE TO MELT YOUR HEART</p></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-icon">C<span>C</span></span><span class="brand-name">THE CHOCOCRAZE<small>HANDCRAFTED INDULGENCE</small></span></a><nav class="desktop-nav"><a href="menu.html">THE MENU</a><a href="story.html">OUR STORY</a><a href="wholesale.html">B2B / PARTNERS</a><a href="contact.html">CONTACT</a></nav><a class="header-cta magnetic" href="https://www.zomato.com/ahmedabad/the-choco-craze-bopal/order" target="_blank" rel="noopener">ORDER NOW <span>↗</span></a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button></header><div class="mobile-menu"><a href="menu.html">The menu</a><a href="story.html">Our story</a><a href="wholesale.html">B2B / Partners</a><a href="contact.html">Contact</a><a href="https://www.zomato.com/ahmedabad/the-choco-craze-bopal/order" target="_blank">Order now ↗</a></div>
+
+  <main id="top">
+    <section class="hero dark-section">
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="hero-copy">
+        <p class="eyebrow reveal">A LITTLE MORE INDULGENCE <span>— EST. 2025</span></p>
+        <h1 class="hero-title"><span>LOVE AT</span><em>FIRST</em><span>BITE<span class="gold-dot">.</span></span></h1>
+        <p class="hero-sub reveal">A delicious little world of handcrafted desserts.<br>Made with love. Remembered with every bite.</p>
+        <div class="hero-actions reveal"><a class="button button-gold magnetic" href="menu.html">EXPLORE THE GOOD STUFF <span>↗</span></a><a class="text-link" href="story.html">DISCOVER OUR WORLD <span>↓</span></a></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract 3D chocolate sculpture">
+        <img class="hero-product-visual" src="assets/images/hero-dessert.png" alt="Chocolate mousse jar, brownie and blueberry cheesecake"><canvas id="choco-canvas"></canvas>
+        <div class="hero-stamp">100%<br><b>VEG</b><span>ALWAYS</span></div>
+        <div class="hero-side-note">COUVERTURE CHOCOLATE · PREMIUM INGREDIENTS</div>
+      </div>
+      <div class="hero-bottom"><span>AHMEDABAD · INDIA</span><span class="scroll-cue">SCROLL TO TASTE <b>↓</b></span><span>01 / 05</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Brand highlights"><div class="ticker-track"><span>MADE WITH LOVE</span><b>✳</b><span>PURE VEGETARIAN</span><b>✳</b><span>PREMIUM INGREDIENTS</span><b>✳</b><span>HAPPINESS IN EVERY BITE</span><b>✳</b><span>MADE WITH LOVE</span><b>✳</b><span>PURE VEGETARIAN</span><b>✳</b><span>PREMIUM INGREDIENTS</span><b>✳</b><span>HAPPINESS IN EVERY BITE</span><b>✳</b></div></section>
+
+    <section class="intro cream-section" id="story">
+      <div class="section-kicker reveal"><span>01 / THE FEELING</span><span>MORE THAN JUST DESSERT</span></div>
+      <div class="intro-layout">
+        <h2 class="display-heading reveal">Some things<br>are <em>meant</em><br>to be <span class="underlined">shared.</span></h2>
+        <div class="intro-aside reveal"><p class="large-copy">And some are too good not to keep all to yourself.</p><p>At The ChocoCraze, we turn everyday moments into delicious memories. From silky mousse to dreamy cheesecakes, every creation is a little celebration of flavour, texture and joy.</p><a class="circle-link magnetic" href="#collection"><span>MEET YOUR<br>NEW FAVOURITE</span><b>↘</b></a></div>
+      </div>
+      <div class="intro-photo"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1800&q=85" alt="Rich chocolate cake with glossy frosting" loading="lazy"><span class="photo-label">A MOMENT WORTH SAVOURING — 2026</span></div>
+    </section>
+
+    <section class="collection dark-section" id="collection">
+      <div class="section-kicker light reveal"><span>02 / THE GOOD STUFF</span><span>SCROLL. CRAVE. REPEAT.</span></div>
+      <div class="collection-heading"><h2 class="display-heading light reveal">Meet the <em>cravings.</em></h2><p class="reveal">A few of our most-loved reasons<br>to make today a little sweeter.</p></div>
+      <div class="product-grid">
+        <article class="product-card product-tall" data-product="Chocolate Mousse Jar"><a class="product-image" href="#order"><img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1000&q=85" alt="Chocolate mousse dessert" loading="lazy"><span class="product-index">01</span><span class="product-arrow">↗</span></a><div class="product-meta"><div><h3>Chocolate Mousse Jar</h3><p>Silky, rich & cloud-like</p></div><strong>₹199</strong></div></article>
+        <article class="product-card product-offset" data-product="Blueberry Cheesecake"><a class="product-image" href="#order"><img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=1000&q=85" alt="Blueberry cheesecake slice" loading="lazy"><span class="product-index">02</span><span class="product-arrow">↗</span></a><div class="product-meta"><div><h3>Blueberry Cheesecake</h3><p>Creamy with a berry twist</p></div><strong>₹209</strong></div></article>
+        <article class="product-card product-tall product-third" data-product="Nutella Cheesecake"><a class="product-image" href="#order"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=1000&q=85" alt="Chocolate cheesecake dessert" loading="lazy"><span class="product-index">03</span><span class="product-arrow">↗</span></a><div class="product-meta"><div><h3>Nutella Cheesecake</h3><p>A hazelnut-happy affair</p></div><strong>₹239</strong></div></article>
+        <article class="product-card product-offset" data-product="Chocolate Overload Jar"><a class="product-image" href="#order"><img src="https://images.unsplash.com/photo-1541783245831-57d6fb0926d3?auto=format&fit=crop&w=1000&q=85" alt="Decadent chocolate dessert" loading="lazy"><span class="product-index">04</span><span class="product-arrow">↗</span></a><div class="product-meta"><div><h3>Chocolate Overload Jar</h3><p>For the serious chocoholics</p></div><strong>₹279</strong></div></article>
+      </div>
+      <div class="collection-foot"><span>YOUR NEXT HAPPY PLACE IS ONE BITE AWAY.</span><a class="button button-outline magnetic" href="#order">ORDER YOUR FAVOURITES <span>↗</span></a></div>
+    </section>
+
+    <section class="manifesto cream-section" id="craft">
+      <div class="manifesto-image"><img src="https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&w=1400&q=85" alt="Chocolate being prepared by hand" loading="lazy"><div class="image-caption">THE ART OF MAKING SOMETHING SPECIAL</div></div>
+      <div class="manifesto-copy"><div class="section-kicker reveal"><span>03 / THE CRAFT</span><span>GOODNESS, BY DESIGN</span></div><h2 class="display-heading reveal">The secret<br>is in the <em>details.</em></h2><p class="large-copy reveal">Real indulgence doesn't need shortcuts.</p><p class="reveal">We believe beautiful desserts begin with thoughtful ingredients, careful hands and a whole lot of passion. That's why we choose couverture chocolate and premium ingredients to create flavours worth coming back for.</p><div class="craft-points"><div class="craft-point reveal"><span>01</span><b>PREMIUM INGREDIENTS</b><small>Thoughtfully selected, always.</small></div><div class="craft-point reveal"><span>02</span><b>PURE VEGETARIAN</b><small>Deliciously made, the veg way.</small></div><div class="craft-point reveal"><span>03</span><b>MADE TO DELIGHT</b><small>Small details. Big happiness.</small></div></div></div>
+    </section>
+
+    <section class="quote-section dark-section"><div class="quote-mark">“</div><p class="quote-text reveal">Happiness is<br>homemade. <em>And chocolate-covered.</em></p><span class="quote-sign reveal">A CHOCOCRAZE KIND OF PROMISE</span><div class="quote-decoration">SWEET<br>THINGS<br>INSIDE</div></section>
+
+    <section class="partners cream-section" id="partners"><div class="section-kicker reveal"><span>04 / GROW TOGETHER</span><span>GOOD TASTE IS GOOD BUSINESS</span></div><div class="partner-layout"><div><h2 class="display-heading reveal">Let's make<br>something <em>delicious</em><br>together.</h2><p class="partner-intro reveal">A café, bakery, restaurant, hotel or a brand with a sweet idea? Let's put something wonderful on your menu.</p><a class="button button-dark magnetic reveal" href="https://wa.me/917600086881?text=Hello%20The%20ChocoCraze%2C%20I%27m%20interested%20in%20a%20B2B%20partnership." target="_blank" rel="noopener">LET'S TALK BUSINESS <span>↗</span></a></div><div class="partner-list"><div class="partner-item reveal"><span>01</span><b>CAFÉS & BAKERIES</b><i>↗</i></div><div class="partner-item reveal"><span>02</span><b>RESTAURANTS & HOTELS</b><i>↗</i></div><div class="partner-item reveal"><span>03</span><b>WHOLESALE & BULK</b><i>↗</i></div><div class="partner-item reveal"><span>04</span><b>CORPORATE GIFTING</b><i>↗</i></div><p class="partner-note">YOUR VISION. OUR DESSERTS. A SWEET PARTNERSHIP.</p></div></div></section>
+
+    <section class="order-section dark-section" id="order"><div class="order-glow"></div><div class="section-kicker light reveal"><span>05 / YOUR HAPPY ENDING</span><span>GO ON. YOU DESERVE IT.</span></div><div class="order-content"><p class="eyebrow reveal">THE CRAVING IS REAL.</p><h2 class="order-heading reveal">One click<br>closer to <em>heaven.</em></h2><p class="order-copy reveal">Your favourite dessert is waiting. Make your day a little sweeter.</p><div class="order-actions reveal"><a class="button button-gold magnetic" href="https://www.zomato.com/ahmedabad/the-choco-craze-bopal/order" target="_blank" rel="noopener">ORDER ON ZOMATO <span>↗</span></a><a class="button button-outline magnetic" href="https://wa.me/917600086881?text=Hello%20The%20ChocoCraze%2C%20I%27d%20love%20to%20place%20an%20order." target="_blank" rel="noopener">ORDER ON WHATSAPP <span>↗</span></a></div><span class="order-small">PURE VEGETARIAN · AHMEDABAD · MADE WITH LOVE</span></div></section>
+  </main>
+
+<footer class="footer dark-section"><div class="footer-top"><a class="brand footer-brand" href="index.html"><span class="brand-icon">C<span>C</span></span><span class="brand-name">THE CHOCOCRAZE<small>HANDCRAFTED INDULGENCE</small></span></a><p>Life is short.<br>Make it <em>sweet.</em></p><a class="back-top" href="#top">BACK TO TOP ↑</a></div><div class="footer-bottom"><span>© 2026 THE CHOCOCRAZE. MADE WITH LOVE.</span><span>AHMEDABAD, INDIA</span><a href="https://www.instagram.com/choco_craze_2025/" target="_blank" rel="noopener">INSTAGRAM ↗</a></div></footer><div class="toast" role="status" aria-live="polite"></div>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
